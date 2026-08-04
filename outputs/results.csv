@@ -1,0 +1,21 @@
+Image,Category,Score,Passed,Guidance
+blur1.png,blurry,85,True,Glare detected. Avoid direct light.
+blur2.png,blurry,85,True,Glare detected. Avoid direct light.
+blur3.png,blurry,85,True,Glare detected. Avoid direct light.
+blur4.png,blurry,85,True,Glare detected. Avoid direct light.
+blur5.jpeg,blurry,45,False,"Image is too bright. Reduce lighting., Glare detected. Avoid direct light., Move finger closer to the camera."
+dark1.png,dark,65,True,"Image is too dark. Increase lighting., Glare detected. Avoid direct light."
+dark2.png,dark,80,True,Image is too dark. Increase lighting.
+dark3.png,dark,65,True,"Image is too dark. Increase lighting., Glare detected. Avoid direct light."
+dark4.png,dark,65,True,"Image is too dark. Increase lighting., Glare detected. Avoid direct light."
+dark5.png,dark,85,True,Glare detected. Avoid direct light.
+glare1.png,glare,85,True,Glare detected. Avoid direct light.
+glare2.png,glare,85,True,Glare detected. Avoid direct light.
+glare3.png,glare,85,True,Glare detected. Avoid direct light.
+glare4.png,glare,85,True,Glare detected. Avoid direct light.
+glare5.png,glare,85,True,Glare detected. Avoid direct light.
+good1.png,good,85,True,Glare detected. Avoid direct light.
+good2.jpg,good,100,True,Good capture. Ready for processing.
+good3.png,good,85,True,Glare detected. Avoid direct light.
+good4.jpeg,good,100,True,Good capture. Ready for processing.
+good5.jpeg,good,80,True,Fingerprint ridges are unclear.
